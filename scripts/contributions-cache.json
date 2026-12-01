@@ -1,13 +1,9 @@
 {
   "total": {
-    "allTime": 2330,
-    "lastYear": 2024
+    "allTime": 2337,
+    "lastYear": 2029
   },
   "contributions": [
-    {
-      "date": "2025-12-01",
-      "count": 2
-    },
     {
       "date": "2025-12-02",
       "count": 19
@@ -1462,6 +1458,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 7
+    },
+    {
+      "date": "2026-12-01",
       "count": 1
     }
   ]
