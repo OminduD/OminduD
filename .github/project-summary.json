@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T20:17:34.426Z",
-  "total_repos": 31,
-  "public_repos": 31,
+  "updated_at": "2026-12-07T07:41:20.910Z",
+  "total_repos": 32,
+  "public_repos": 32,
   "private_repos": 0,
   "repositories": [
     {
@@ -313,6 +313,16 @@
       "stars": 0,
       "forks": 0,
       "html_url": "https://github.com/OminduD/qmlbox"
+    },
+    {
+      "name": "smartgov-lk",
+      "private": false,
+      "language": null,
+      "created_at": "2026-12-07T06:42:42Z",
+      "updated_at": "2026-12-07T06:42:43Z",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/OminduD/smartgov-lk"
     }
   ]
 }
